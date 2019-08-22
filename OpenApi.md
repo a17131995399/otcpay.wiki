@@ -93,10 +93,10 @@
          SimpleDateFormat sdf = new SimpleDateFormat("yyy-MM-dd HH:mm:ss");
         String s = RadomUtils.randomUtils(true, 8, 8);
         String format = sdf.format(new Date());
-        //用户id
-        String raw1 = "用户ID&"+format+"&"+s;
-        //用户apiKey
-        String raw2 =  "用户APIKEY&"+format+"&"+s;
+        //要操作的用户Id
+        String raw1 = "要操作的用户Id&"+format+"&"+s;
+        //与要操作用户的授权关联Id
+        String raw2 =  "授权关联Id&"+format+"&"+s;
         MessageDigest md = MessageDigest.getInstance("MD5");
         // 将字符串raw2转换为字节数组，再将转换字节数组转为16进制字符串。
         String result =PasswordEncoder.byteArrayToHexString(md.digest(raw2.getBytes("utf-8")));
