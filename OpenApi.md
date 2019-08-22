@@ -98,9 +98,9 @@
         //用户apiKey
         String raw2 =  "用户APIKEY&"+format+"&"+s;
         MessageDigest md = MessageDigest.getInstance("MD5");
-        // 将字符串raw2转换为字节数组，再将转换字节数组为16进制字串
+        // 将字符串raw2转换为字节数组，再将转换字节数组转为16进制字符串。
         String result =PasswordEncoder.byteArrayToHexString(md.digest(raw2.getBytes("utf-8")));
-        //将字符串result与字符串raw1拼接得到字节数组并用base64进行加密生成designateUserAuMd5 。
+        //再将字符串result与字符串raw1拼接得到字节数组并用base64进行加密生成designateUserAuMd5 。
         String designateUserAuMd5 = new String(Base64.encodeBase64((result +"," + raw1).getBytes()));
 
 ### 创建商户定向收款单（指定付款用户）  
