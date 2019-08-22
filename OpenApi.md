@@ -114,7 +114,7 @@
 | 参数 | 类型 | 是否必选 | 描述 |
 | --- | --- | --- | --- |
 | access_token | String | 必选 | 会话Token。通过api登录接口获取 |
-| designate_user_au_md5 | String | 选填 |生成方法见上文MD5加密获取获取designate_user_au_md5。选填，如果填写则操作所属该账号的信息，反之则操作access_token所属账号的信息。 |
+| designate_user_au_md5 | String | 选填 |生成方法见上文MD5加密获取designate_user_au_md5。选填，如果填写则操作所属该账号的信息，反之则操作access_token所属账号的信息。 |
 | receipt_amount | BigDecimal | 必选 | 收款数量 |
 | otc_pay_coin | Integer | 必选 | OTC交易的付款货币（法币）。1:CNY/2:USD。目前仅支持CNY |
 | is_success_redirect | Integer | 必选 | 请求完成后，是否重定向访问路径。0不需要重定向/1重定向至指定URL |
@@ -145,7 +145,7 @@
 | 参数 | 类型 | 是否必选 | 描述 |
 | --- | --- | --- | --- |
 | access_token | String | 必选 | 会话Token。通过api登录接口获取 |
-| designate_user_au_md5 | String | 选填 | 生成方法见上文MD5加密获取获取designate_user_au_md5。选填，如果填写则操作所属该账号的信息，反之则操作access_token所属账号的信息。 | 
+| designate_user_au_md5 | String | 选填 | 生成方法见上文MD5加密获取designate_user_au_md5。选填，如果填写则操作所属该账号的信息，反之则操作access_token所属账号的信息。 | 
 | otc_pay_coin | Integer | 必选 | OTC交易的付款货币（法币）。1:CNY/2:USD。目前仅支持CNY |
 | bear_difference | Integer | 必选 | 商户是否承担用户卖出时，市场产生的差价(买一与实际卖出之间)。1承担/2不承担 |
 | is_success_redirect | Integer | 必选 | 请求完成后，是否重定向访问路径。0不需要重定向/1重定向至指定URL |
@@ -175,7 +175,7 @@
 | 参数 | 类型 | 是否必选 | 描述 |
 | --- | --- | --- | --- |
 | access_token | String | 必选 | 会话Token。通过api登录接口获取 |
-| designate_user_au_md5 | String | 选填 | 生成方法见上文MD5加密获取获取designate_user_au_md5。选填，如果填写则操作所属该账号的信息，反之则操作access_token所属账号的信息。 | 
+| designate_user_au_md5 | String | 选填 | 生成方法见上文MD5加密获取designate_user_au_md5。选填，如果填写则操作所属该账号的信息，反之则操作access_token所属账号的信息。 | 
 | merchant_order_id | String | 必选 |商家订单Id |
 
 #### Response：
