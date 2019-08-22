@@ -85,7 +85,20 @@
     | 60000 | APIKEY不存在 | 
     | 60001 | API签名错误 (考虑参数是否按顺序排列，参数名是否正确)| 
     | 60002 | 签名参数错误 (参数为NULL) | 
-    
+	
+### MD5加密获取获取designate_user_au_md5
+
+#### 获取designate_user_au_md5步骤
+        
+        SimpleDateFormat sdf = new SimpleDateFormat("yyy-MM-dd HH:mm:ss");
+        String s = RadomUtils.randomUtils(true, 8, 8);
+        String format = sdf.format(new Date());
+        String raw1 = "用户ID&"+format+"&"+s;
+        String raw2 =  "用户APIKEY&"+format+"&"+s;
+		MessageDigest md = MessageDigest.getInstance("MD5");
+			// 加密后的字符串
+		result = byteArrayToHexString(md.digest(raw2).getBytes("utf-8")));
+        String designateUserAuMd5 = Base64Utils.encode((sign_tmp +"," + raw1).getBytes());
 
 ### 创建商户定向收款单（指定付款用户）  
 
