@@ -89,16 +89,17 @@
 ### MD5加密获取获取designate_user_au_md5
 
 #### 获取designate_user_au_md5步骤
-        
-        SimpleDateFormat sdf = new SimpleDateFormat("yyy-MM-dd HH:mm:ss");
+      
+         SimpleDateFormat sdf = new SimpleDateFormat("yyy-MM-dd HH:mm:ss");
         String s = RadomUtils.randomUtils(true, 8, 8);
         String format = sdf.format(new Date());
         String raw1 = "用户ID&"+format+"&"+s;
         String raw2 =  "用户APIKEY&"+format+"&"+s;
-		MessageDigest md = MessageDigest.getInstance("MD5");
-			// 加密后的字符串
-		result = byteArrayToHexString(md.digest(raw2).getBytes("utf-8")));
-        String designateUserAuMd5 = Base64Utils.encode((sign_tmp +"," + raw1).getBytes());
+        MessageDigest md = MessageDigest.getInstance("MD5");
+        // 将字符串raw2转换为字节数组，再将转换字节数组为16进制字串
+        String result =PasswordEncoder.byteArrayToHexString(md.digest(raw2.getBytes("utf-8")));
+        //将字符串result与字符串raw1拼接得到字节数组并用base64进行加密生成designateUserAuMd5 。
+        String designateUserAuMd5 = new String(Base64.encodeBase64((result +"," + raw1).getBytes()));
 
 ### 创建商户定向收款单（指定付款用户）  
 
