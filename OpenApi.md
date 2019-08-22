@@ -93,7 +93,9 @@
          SimpleDateFormat sdf = new SimpleDateFormat("yyy-MM-dd HH:mm:ss");
         String s = RadomUtils.randomUtils(true, 8, 8);
         String format = sdf.format(new Date());
+        //用户id
         String raw1 = "用户ID&"+format+"&"+s;
+        //用户apiKey
         String raw2 =  "用户APIKEY&"+format+"&"+s;
         MessageDigest md = MessageDigest.getInstance("MD5");
         // 将字符串raw2转换为字节数组，再将转换字节数组为16进制字串
