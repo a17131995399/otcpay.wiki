@@ -16,6 +16,8 @@
        并对参数进行排序生成需要签名的字符串（java代码示例如下）：
         //签名所需参数
                StringBuilder sb = new StringBuilder(1024);
+               //Map集合params中添加参数api_key、expire_time、current_time、random。
+               //对params参数集合进行排序。
                SortedMap<String, String> map = new TreeMap<>(params);
                for (Map.Entry<String, String> entry : map.entrySet()) {
                    String key = entry.getKey();
