@@ -1,5 +1,14 @@
 # openAPI接入说明
 
+### H5实例
+
+    https://api.skyotc.io/#/pay              添加收款方式
+    https://api.skyotc.io/#/payChoose        支付
+    https://api.skyotc.io/#/payChooseSell    提现
+    https://api.skyotc.io/#/payDetail        订单详情
+    https://api.skyotc.io/#/setAppeal        申诉
+    https://api.skyotc.io/#/appealDetail     申诉详情
+
 ### 签名流程
     第一步：构造规范化请求字符串
     
