@@ -46,7 +46,7 @@
 
 #### HTTP请求方式及地址
 
-     GET https://skyotc.io/openApi/getSign
+     GET http://api.skyotc.io/api/openApi/getSign
      
 #### Request：
 
@@ -60,7 +60,7 @@
 
 #### 具体获取Token完整请求示例如下：
 
-    https://skyotc.io/openApi/getSign?random=abcdwefasdfae&api_key=e82945b9-cd44-4155-9215-a4b023c868fb&signature=mhdzPukPqQjr4h5GakgjVFXqc3gMZIqaFj6ydUySpyg%3D&expire_time=2019-08-22T06%3A56%3A13&current_time=2019-08-22T06%3A39%3A33
+    http://api.skyotc.io/api/openApi/getSign?random=abcdwefasdfae&api_key=e82945b9-cd44-4155-9215-a4b023c868fb&signature=mhdzPukPqQjr4h5GakgjVFXqc3gMZIqaFj6ydUySpyg%3D&expire_time=2019-08-22T06%3A56%3A13&current_time=2019-08-22T06%3A39%3A33
      
 #### Response：
 
@@ -109,7 +109,7 @@
 
 #### HTTP请求方式及地址  
 
-     POST https://skyotc.io/api/transfer/creatMerchantReceiptForDesignateUser
+     POST http://api.skyotc.io/api/api/transfer/creatMerchantReceiptForDesignateUser
 
 #### Request：
 
@@ -140,7 +140,7 @@
 
 #### HTTP请求方式及地址  
 
-     POST https://skyotc.io/api/transfer/creatMerchantReturnForDesignateUser
+     POST http://api.skyotc.io/api/api/transfer/creatMerchantReceiptForDesignateUser
 
 #### Request：
 
@@ -170,7 +170,7 @@
 
 #### HTTP请求方式及地址  
 
-     POST https://skyotc.io/api/merchantOrder/getMerchantOrder
+     POST http://api.skyotc.io/api/api/merchantOrder/getMerchantOrder
 
 #### Request：
 
